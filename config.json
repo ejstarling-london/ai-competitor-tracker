@@ -1,0 +1,49 @@
+{
+  "competitors": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/blog",
+      "description": "OpenAI blog for product announcements and updates"
+    },
+    {
+      "name": "Google AI",
+      "url": "https://research.google/blog/",
+      "description": "Google Research blog"
+    },
+    {
+      "name": "Microsoft AI",
+      "url": "https://blogs.microsoft.com/ai/",
+      "description": "Microsoft AI blog"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news",
+      "description": "Anthropic news and updates"
+    },
+    {
+      "name": "DeepMind",
+      "url": "https://deepmind.google/discover/blog/",
+      "description": "DeepMind research blog"
+    },
+    {
+      "name": "r/MachineLearning",
+      "url": "https://www.reddit.com/r/MachineLearning/hot.json",
+      "description": "Reddit Machine Learning community"
+    },
+    {
+      "name": "r/artificial",
+      "url": "https://www.reddit.com/r/artificial/hot.json",
+      "description": "Reddit AI community"
+    }
+  ],
+  "scraping_settings": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "timeout": 10,
+    "delay_between_requests": 1
+  },
+  "report_settings": {
+    "output_directory": "reports",
+    "date_format": "%Y-%m-%d",
+    "max_articles_per_company": 10
+  }
+}

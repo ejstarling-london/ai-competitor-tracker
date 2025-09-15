@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python3:*)",
+      "WebFetch(domain:ai.googleblog.com)",
+      "WebFetch(domain:blog.research.google)",
+      "WebFetch(domain:research.google)",
+      "WebFetch(domain:deepmind.google)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
